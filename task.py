@@ -1,7 +1,6 @@
 
 import pandas as pd
 
-
 class WeatherReport:
 
     def __init__(self, file_name):
@@ -12,7 +11,7 @@ class WeatherReport:
     def show_data(self):
         print("The Original Data is:\n", self.df)
 
-    # 1. Yearly Report
+    # 1. Yearly Reports
     def yearly_report(self, year):
 
         year_data = self.df[self.df["Date"].dt.year == year]
